@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0bd2af69d3933c51553470bb1dcfef4b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 20px; left: 20px; z-index:9999; background: white; padding: 10px 14px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); font-size: 14px;">
+<b>Krótkofofalówki — Zwardoń (imiona i nazwiska)</b><br>
+Każda pinezka ma etykietę z imieniem i nazwiskiem.<br>
+Tooltip: numer — imię i nazwisko — adres.<br>
+Popup: pełne szczegóły.
+</div>
+    
+            <div class="folium-map" id="map_0bd2af69d3933c51553470bb1dcfef4b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0bd2af69d3933c51553470bb1dcfef4b = L.map(
+                "map_0bd2af69d3933c51553470bb1dcfef4b",
+                {
+                    center: [49.504841, 18.9782358],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 14,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b5c654bed28ed8f3684245eaa2da5090 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var marker_e7f905dfe1710dc8d80455c1c80521bf = L.marker(
+                [49.49408013759609, 18.9820381207025],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_a212fd5ba1f2abcbdab4cd612f4f03d0 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_e7f905dfe1710dc8d80455c1c80521bf.setIcon(icon_a212fd5ba1f2abcbdab4cd612f4f03d0);
+        
+    
+        var popup_065739c5942b78ac86755d58ae4cc9ae = L.popup({"maxWidth": "100%"});
+
+        
+            var html_4602ec64cdee59210a04b0815e9b9791 = $(`<div id="html_4602ec64cdee59210a04b0815e9b9791" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 101</b><br>     <b>Marta Szajah</b><br>     <i>Zwardoń 196</i><br>     S/N: 2412A00615     </div>`)[0];
+            popup_065739c5942b78ac86755d58ae4cc9ae.setContent(html_4602ec64cdee59210a04b0815e9b9791);
+        
+
+        marker_e7f905dfe1710dc8d80455c1c80521bf.bindPopup(popup_065739c5942b78ac86755d58ae4cc9ae)
+        ;
+
+        
+    
+    
+            marker_e7f905dfe1710dc8d80455c1c80521bf.bindTooltip(
+                `<div>
+                     NaturalnieTy – 101 — Marta Szajah — Zwardoń 196
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_572778a1b172c4a8e1b9240133fd3f5e = L.marker(
+                [49.49423013759609, 18.982288120702503],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_1ca563d8932aa06dbf3b14e306dbe44b = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eMarta Szajah\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_572778a1b172c4a8e1b9240133fd3f5e.setIcon(div_icon_1ca563d8932aa06dbf3b14e306dbe44b);
+        
+    
+            var marker_404ea51fb5403776b8fb2e6a44c87d7a = L.marker(
+                [49.504943779587926, 18.974638124048145],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_53a965f58496aa68d29f6f57f2c11d27 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_404ea51fb5403776b8fb2e6a44c87d7a.setIcon(icon_53a965f58496aa68d29f6f57f2c11d27);
+        
+    
+        var popup_4d290471b0db73fd91c3c8e5c7190657 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_39fed0c337f491b9f3309e7025948851 = $(`<div id="html_39fed0c337f491b9f3309e7025948851" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 102</b><br>     <b>Jacek Hojny</b><br>     <i>Zwardoń 35</i><br>     S/N: 2412A00616     </div>`)[0];
+            popup_4d290471b0db73fd91c3c8e5c7190657.setContent(html_39fed0c337f491b9f3309e7025948851);
+        
+
+        marker_404ea51fb5403776b8fb2e6a44c87d7a.bindPopup(popup_4d290471b0db73fd91c3c8e5c7190657)
+        ;
+
+        
+    
+    
+            marker_404ea51fb5403776b8fb2e6a44c87d7a.bindTooltip(
+                `<div>
+                     NaturalnieTy – 102 — Jacek Hojny — Zwardoń 35
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a8330f0208d5ee6d0912a8ab5d1fcb98 = L.marker(
+                [49.505093779587924, 18.974888124048146],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_68a426fc1e73e8467dc9906afae8fe35 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eJacek Hojny\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_a8330f0208d5ee6d0912a8ab5d1fcb98.setIcon(div_icon_68a426fc1e73e8467dc9906afae8fe35);
+        
+    
+            var marker_4b575ce85d4c6fa13996197b9cc3b8df = L.marker(
+                [49.51439960021274, 18.99513909587833],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_5963d361196cabce8e60de4260bfb6ae = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_4b575ce85d4c6fa13996197b9cc3b8df.setIcon(icon_5963d361196cabce8e60de4260bfb6ae);
+        
+    
+        var popup_61087c5e10961af4f1b6413b69d5f7c0 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ee9957df9be4309f1df448f0fa93ab70 = $(`<div id="html_ee9957df9be4309f1df448f0fa93ab70" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 103</b><br>     <b>Irena Talik</b><br>     <i>Zwardoń 149B</i><br>     S/N: 2412A00625     </div>`)[0];
+            popup_61087c5e10961af4f1b6413b69d5f7c0.setContent(html_ee9957df9be4309f1df448f0fa93ab70);
+        
+
+        marker_4b575ce85d4c6fa13996197b9cc3b8df.bindPopup(popup_61087c5e10961af4f1b6413b69d5f7c0)
+        ;
+
+        
+    
+    
+            marker_4b575ce85d4c6fa13996197b9cc3b8df.bindTooltip(
+                `<div>
+                     NaturalnieTy – 103 — Irena Talik — Zwardoń 149B
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_97e7fca1bb8998a49255b657324c42fa = L.marker(
+                [49.51454960021274, 18.99538909587833],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_a52951b023111a85450caa06a7471bce = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eIrena Talik\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_97e7fca1bb8998a49255b657324c42fa.setIcon(div_icon_a52951b023111a85450caa06a7471bce);
+        
+    
+            var marker_03b330b46d69702da68398c976063952 = L.marker(
+                [49.51221729141989, 18.97201650575349],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_ee25dd997a72bb9fa116881c55a248f2 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_03b330b46d69702da68398c976063952.setIcon(icon_ee25dd997a72bb9fa116881c55a248f2);
+        
+    
+        var popup_a32853ade46a6736103a6d739bea9f39 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8490528569a46edb8be870198b6cfde9 = $(`<div id="html_8490528569a46edb8be870198b6cfde9" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 104</b><br>     <b>Wiesław Zając</b><br>     <i>Zwardoń 117A</i><br>     S/N: 2412A00613     </div>`)[0];
+            popup_a32853ade46a6736103a6d739bea9f39.setContent(html_8490528569a46edb8be870198b6cfde9);
+        
+
+        marker_03b330b46d69702da68398c976063952.bindPopup(popup_a32853ade46a6736103a6d739bea9f39)
+        ;
+
+        
+    
+    
+            marker_03b330b46d69702da68398c976063952.bindTooltip(
+                `<div>
+                     NaturalnieTy – 104 — Wiesław Zając — Zwardoń 117A
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_770bebfc730aa1ec9bf457c7a90a889f = L.marker(
+                [49.512367291419885, 18.972266505753492],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_7f97cdf400c98ec141c7eb6070785fa0 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eWies\u0142aw Zaj\u0105c\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_770bebfc730aa1ec9bf457c7a90a889f.setIcon(div_icon_7f97cdf400c98ec141c7eb6070785fa0);
+        
+    
+            var marker_7e4b06956446844940eb1ffdaafccc98 = L.marker(
+                [49.51060026526111, 18.96517464198748],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_850a3fbd7919e10c61b380c022f7d709 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_7e4b06956446844940eb1ffdaafccc98.setIcon(icon_850a3fbd7919e10c61b380c022f7d709);
+        
+    
+        var popup_a25a9c94ee2ca078d6ab6fd508e8258d = L.popup({"maxWidth": "100%"});
+
+        
+            var html_418aee705fd70d0d65224c4f2ba2043a = $(`<div id="html_418aee705fd70d0d65224c4f2ba2043a" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 105</b><br>     <b>Grzegorz Pydych</b><br>     <i>Zwardoń 85A</i><br>     S/N: 2412A00611     </div>`)[0];
+            popup_a25a9c94ee2ca078d6ab6fd508e8258d.setContent(html_418aee705fd70d0d65224c4f2ba2043a);
+        
+
+        marker_7e4b06956446844940eb1ffdaafccc98.bindPopup(popup_a25a9c94ee2ca078d6ab6fd508e8258d)
+        ;
+
+        
+    
+    
+            marker_7e4b06956446844940eb1ffdaafccc98.bindTooltip(
+                `<div>
+                     NaturalnieTy – 105 — Grzegorz Pydych — Zwardoń 85A
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6f526512b70c75f78d9020f93801a8ab = L.marker(
+                [49.51075026526111, 18.965424641987482],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_4b412570be0e87b045164e574d3b4aa0 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eGrzegorz Pydych\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_6f526512b70c75f78d9020f93801a8ab.setIcon(div_icon_4b412570be0e87b045164e574d3b4aa0);
+        
+    
+            var marker_d7c4d0271babf711a69dd12b3fbb0ea8 = L.marker(
+                [49.48921302840273, 18.972518210087124],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_6f20764871429e8293428f65bdf1fa0c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_d7c4d0271babf711a69dd12b3fbb0ea8.setIcon(icon_6f20764871429e8293428f65bdf1fa0c);
+        
+    
+        var popup_7b1ab11c4bf852164a437ac7650587e2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c53c9784ec0bcefcdfed20f6a784386d = $(`<div id="html_c53c9784ec0bcefcdfed20f6a784386d" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 106</b><br>     <b>Mieczysław Śliwa</b><br>     <i>Zwardoń 233A</i><br>     S/N: 2412A00614     </div>`)[0];
+            popup_7b1ab11c4bf852164a437ac7650587e2.setContent(html_c53c9784ec0bcefcdfed20f6a784386d);
+        
+
+        marker_d7c4d0271babf711a69dd12b3fbb0ea8.bindPopup(popup_7b1ab11c4bf852164a437ac7650587e2)
+        ;
+
+        
+    
+    
+            marker_d7c4d0271babf711a69dd12b3fbb0ea8.bindTooltip(
+                `<div>
+                     NaturalnieTy – 106 — Mieczysław Śliwa — Zwardoń 233A
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_721bbd535cb05481c8b41b415965d90b = L.marker(
+                [49.48936302840273, 18.972768210087125],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_81e439da7566c0ec9a4ad94ea84149ac = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eMieczys\u0142aw \u015aliwa\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_721bbd535cb05481c8b41b415965d90b.setIcon(div_icon_81e439da7566c0ec9a4ad94ea84149ac);
+        
+    
+            var marker_aeea7ff8f7ce961180ca08bc9c54a9a3 = L.marker(
+                [49.489498992791084, 18.97372786277059],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_12b5b2e3656dc775daaa2eb08810f609 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_aeea7ff8f7ce961180ca08bc9c54a9a3.setIcon(icon_12b5b2e3656dc775daaa2eb08810f609);
+        
+    
+        var popup_7a83120ed99f393e137d7f5bcf6d5a0e = L.popup({"maxWidth": "100%"});
+
+        
+            var html_aa5000454e82639abbaf97d5610320e6 = $(`<div id="html_aa5000454e82639abbaf97d5610320e6" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 107</b><br>     <b>Dariusz Płoskonka</b><br>     <i>Zwardoń 232A</i><br>     S/N: 2412A00630     </div>`)[0];
+            popup_7a83120ed99f393e137d7f5bcf6d5a0e.setContent(html_aa5000454e82639abbaf97d5610320e6);
+        
+
+        marker_aeea7ff8f7ce961180ca08bc9c54a9a3.bindPopup(popup_7a83120ed99f393e137d7f5bcf6d5a0e)
+        ;
+
+        
+    
+    
+            marker_aeea7ff8f7ce961180ca08bc9c54a9a3.bindTooltip(
+                `<div>
+                     NaturalnieTy – 107 — Dariusz Płoskonka — Zwardoń 232A
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0490e854b99011f4b726d4d76c3194e8 = L.marker(
+                [49.48964899279108, 18.973977862770592],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_bdffb88be76be18fdd89fc887537532d = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eDariusz P\u0142oskonka\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_0490e854b99011f4b726d4d76c3194e8.setIcon(div_icon_bdffb88be76be18fdd89fc887537532d);
+        
+    
+            var marker_4bf3ffe9c2a7af6b8b7b47ea0f03703c = L.marker(
+                [49.49799146137049, 18.976419725004398],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var icon_3f3d02ffdb67c19349a09b20e2178b2c = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "user", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_4bf3ffe9c2a7af6b8b7b47ea0f03703c.setIcon(icon_3f3d02ffdb67c19349a09b20e2178b2c);
+        
+    
+        var popup_e5a0d115b5f0114f6db01e2503627abd = L.popup({"maxWidth": "100%"});
+
+        
+            var html_af346acbe86df502bca724838c1ff61f = $(`<div id="html_af346acbe86df502bca724838c1ff61f" style="width: 100.0%; height: 100.0%;">     <b>NaturalnieTy – 108</b><br>     <b>Ryszard Ligocki</b><br>     <i>Zwardoń 43B</i><br>     S/N: 2412A00612     </div>`)[0];
+            popup_e5a0d115b5f0114f6db01e2503627abd.setContent(html_af346acbe86df502bca724838c1ff61f);
+        
+
+        marker_4bf3ffe9c2a7af6b8b7b47ea0f03703c.bindPopup(popup_e5a0d115b5f0114f6db01e2503627abd)
+        ;
+
+        
+    
+    
+            marker_4bf3ffe9c2a7af6b8b7b47ea0f03703c.bindTooltip(
+                `<div>
+                     NaturalnieTy – 108 — Ryszard Ligocki — Zwardoń 43B
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_946ff170aae61d90a257290ab4d4b654 = L.marker(
+                [49.49814146137049, 18.9766697250044],
+                {}
+            ).addTo(map_0bd2af69d3933c51553470bb1dcfef4b);
+        
+    
+            var div_icon_baef7def2c518b6d150533f97a5b1123 = L.divIcon({"className": "empty", "html": "\u003cdiv style=\"font-size:12px; background:rgba(255,255,255,0.8); padding:2px 6px; border-radius:6px; box-shadow:0 1px 3px rgba(0,0,0,0.3);\"\u003eRyszard Ligocki\u003c/div\u003e", "iconAnchor": [0, 0], "iconSize": [150, 36]});
+            marker_946ff170aae61d90a257290ab4d4b654.setIcon(div_icon_baef7def2c518b6d150533f97a5b1123);
+        
+</script>
+</html>
